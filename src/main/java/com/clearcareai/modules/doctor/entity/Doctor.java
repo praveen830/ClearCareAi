@@ -40,8 +40,8 @@ public class Doctor {
     private String qualification;
     @Column (name="experience_years",nullable = false)
     private Integer experienceYears;
-    @Column (name="consulation_fee",nullable = false,precision = 10,scale = 2)
-    private java.math.BigDecimal consulationFee;
+    @Column (name="consultation_fee",nullable = false,precision = 10,scale = 2)
+    private java.math.BigDecimal consultationFee;
     @Column (columnDefinition = "text")
     private String bio;
     @Builder.Default
@@ -51,8 +51,8 @@ public class Doctor {
     @Column (name="created_at",updatable = false)
     private LocalDateTime createdAt;
     @UpdateTimestamp 
-    @Column (name="update_at")
-    private LocalDateTime updateAt;
+    @Column (name="updated_at")
+    private LocalDateTime updatedAt;
 
 
     
